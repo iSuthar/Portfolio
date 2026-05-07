@@ -1,0 +1,7 @@
+# Strip notebook outputs on commit (keeps git history small).
+# Requires `nbstripout` to be installed and registered locally:
+#   uv tool install nbstripout
+#   nbstripout --install
+*.ipynb filter=nbstripout
+*.ipynb diff=ipynb
+*.zpln filter=nbstripout

@@ -1,0 +1,13 @@
+# Notes
+
+Long-form study notes. One folder per subject area.
+
+```
+notes/
+├── math/                # linear algebra, probability, optimization, …
+├── stats/               # frequentist, bayesian, causal inference, …
+├── dl/                  # architectures, training tricks, theory, …
+└── ml/                  # classical ML, ensembles, …
+```
+
+Notes are not posts — they can be unfinished, contradictory, and yours alone.

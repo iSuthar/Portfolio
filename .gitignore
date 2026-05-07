@@ -1,0 +1,44 @@
+# Data — never commit raw data
+**/data/raw/*
+**/data/interim/*
+**/data/processed/*
+!**/data/**/.gitkeep
+
+# Models — never commit large artifacts
+**/models/*
+!**/models/.gitkeep
+
+# Experiment outputs
+**/experiments/runs/*
+**/experiments/logs/*
+!**/experiments/runs/.gitkeep
+!**/experiments/logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.python-version
+
+# uv
+.uv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Reports build output
+**/paper/_build/
+**/paper/*.aux
+**/paper/*.log
+**/paper/*.out
+**/paper/*.bbl
+**/paper/*.blg

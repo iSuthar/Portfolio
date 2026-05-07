@@ -1,0 +1,12 @@
+# Inherit the repo-wide .gitignore. Add project-specific ignores below.
+
+# Local secrets
+.env
+*.local
+
+# uv
+.venv/
+uv.lock
+
+# Notebook checkpoints
+.ipynb_checkpoints/
