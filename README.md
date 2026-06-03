@@ -47,3 +47,15 @@ multiple experiments, a manuscript).
 - **Data is never committed.** `data/raw/` is gitignored; only `.gitkeep` lives there.
 - **Notebooks are numbered.** `01_eda.ipynb`, `02_features.ipynb`, …
 - **`src/` is a real package.** Logic moves out of notebooks once it's stable.
+
+For the full operating manual — when to start a new folder, when to graduate
+work, what "done" looks like, and what to maintain on what cadence — see
+[`MAINTAINING.md`](MAINTAINING.md).
+
+For the day-to-day flow of pushing changes to GitHub — first-time setup, the
+3-line update loop, and how to recover when things go wrong — see
+[`GITHUB.md`](GITHUB.md).
+
+For the strategic playbook — what "state-of-the-art work" realistically means
+from where I'm standing, what to read, what to ignore, and 24-month
+milestones — see [`about/journey.md`](about/journey.md).
