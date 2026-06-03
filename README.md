@@ -26,6 +26,10 @@ building, and what I'm thinking about.
 | [`datasets/`](datasets/) | Pointers to where datasets actually live (never raw data). |
 | [`environments/`](environments/) | Shared conda / docker / uv environments. |
 
+The shared `uv` baseline lives in
+[`environments/portfolio/`](environments/portfolio/) for notebook work and
+cross-project scripts.
+
 ## How to start a new project
 
 ```bash

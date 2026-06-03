@@ -1,0 +1,22 @@
+[project]
+name = "portfolio-environment"
+version = "0.1.0"
+description = "Shared uv environment for the portfolio repository."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "ipykernel",
+    "jupyterlab",
+    "matplotlib",
+    "numpy",
+    "opencv-python-headless",
+    "pandas",
+    "pillow",
+    "plotly",
+    "scikit-learn",
+    "seaborn",
+    "tqdm",
+]
+
+[tool.uv]
+package = false
