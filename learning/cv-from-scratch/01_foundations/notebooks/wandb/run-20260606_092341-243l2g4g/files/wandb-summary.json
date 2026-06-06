@@ -1,0 +1,1 @@
+{"epoch/val_accuracy":0.31743869185447693,"epoch/epoch":9,"_step":10,"epoch/accuracy":0.31709808111190796,"_timestamp":1.780737843027052e+09,"best_val_accuracy":0.3297002613544464,"_wandb":{"runtime":20},"_runtime":20,"epoch/loss":1.4948902130126953,"epoch/val_loss":1.452579140663147,"best_val_loss":1.4416126012802124,"epoch/learning_rate":0.004999999888241291}

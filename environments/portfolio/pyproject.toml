@@ -15,6 +15,7 @@ dependencies = [
     "plotly",
     "scikit-learn",
     "seaborn",
+    "tensorflow>=2.21.0",
     "tqdm",
 ]
 

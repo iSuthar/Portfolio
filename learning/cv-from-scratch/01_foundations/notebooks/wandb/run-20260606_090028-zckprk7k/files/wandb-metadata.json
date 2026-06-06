@@ -1,0 +1,17 @@
+{
+  "os": "Linux-6.8.0-1052-azure-x86_64-with-glibc2.39",
+  "python": "CPython 3.12.1",
+  "startedAt": "2026-06-06T09:00:28.992830Z",
+  "program": "/workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/NN_for_image_classification.ipynb",
+  "codePath": "/workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/NN_for_image_classification.ipynb",
+  "codePathLocal": "NN_for_image_classification.ipynb",
+  "git": {
+    "remote": "https://github.com/iSuthar/Portfolio",
+    "commit": "5fcb25d9ed8053ebc94b93c05c58dabd47cd9389"
+  },
+  "email": "ihavcodingflowstate@gmail.com",
+  "root": "/workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks",
+  "host": "codespaces-f5e668",
+  "executable": "/workspaces/Portfolio/environments/portfolio/.venv/bin/python",
+  "writerId": "c7hhywte4xbokpot1z62qhwtn3xinv6s"
+}
