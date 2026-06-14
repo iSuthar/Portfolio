@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_51217/239705505.py", line 68, in train
+    train_dataset, eval_dataset = build_datasets(config)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_51217/239705505.py", line 49, in build_datasets
+    train_ds.map(lambda image, label: preprocess(image, label, config), num_parallel_calls=tf.data.AUTOTUNE)
+    ^^^^^^^^
+NameError: name 'train_ds' is not defined

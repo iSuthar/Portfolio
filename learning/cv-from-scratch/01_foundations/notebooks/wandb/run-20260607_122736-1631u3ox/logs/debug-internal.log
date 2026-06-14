@@ -1,0 +1,19 @@
+{"time":"2026-06-07T12:27:36.031235507Z","level":"INFO","msg":"wandb-core"}
+{"time":"2026-06-07T12:27:36.031575662Z","level":"INFO","msg":"stream: starting","core version":"0.27.2"}
+{"time":"2026-06-07T12:27:36.490680151Z","level":"INFO","msg":"stream: created new stream","id":"1631u3ox"}
+{"time":"2026-06-07T12:27:36.490811325Z","level":"INFO","msg":"handler: started"}
+{"time":"2026-06-07T12:27:36.490960284Z","level":"INFO","msg":"stream: started"}
+{"time":"2026-06-07T12:27:36.491012901Z","level":"INFO","msg":"sender: started"}
+{"time":"2026-06-07T12:27:36.491064771Z","level":"INFO","msg":"writer: started","stream_id":"1631u3ox"}
+{"time":"2026-06-07T12:27:40.322406881Z","level":"INFO","msg":"filestream: sending request","total_files":1}
+{"time":"2026-06-07T12:27:40.747025993Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-06-07T12:27:55.326266696Z","level":"INFO","msg":"filestream: sending request","total_files":3,"history_offset":0,"history_lines":7,"events_offset":0,"events_lines":1,"uploaded_len":2}
+{"time":"2026-06-07T12:27:55.703441327Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-06-07T12:28:08.609636009Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-07T12:28:08.609842414Z","level":"INFO","msg":"filestream: sending request","total_files":3,"history_offset":7,"history_lines":6,"events_offset":1,"events_lines":1,"uploaded_len":2,"complete":true,"exit_code":0}
+{"time":"2026-06-07T12:28:09.241278191Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-06-07T12:28:09.244520687Z","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-06-07T12:28:09.288896781Z","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-06-07T12:28:09.288988011Z","level":"INFO","msg":"handler: closed"}
+{"time":"2026-06-07T12:28:09.289114307Z","level":"INFO","msg":"sender: closed"}
+{"time":"2026-06-07T12:28:09.289155744Z","level":"INFO","msg":"stream: all finished"}

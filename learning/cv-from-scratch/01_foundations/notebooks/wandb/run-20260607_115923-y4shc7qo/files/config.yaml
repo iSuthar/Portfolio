@@ -1,0 +1,76 @@
+_wandb:
+    value:
+        cli_version: 0.27.1
+        e:
+            2kml0ie3oxq8n9kl01lsmi1q3nei3h67:
+                codePath: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/NN_for_image_classification.ipynb
+                codePathLocal: NN_for_image_classification.ipynb
+                cpu_count: 2
+                cpu_count_logical: 4
+                disk:
+                    /:
+                        total: "33636024320"
+                        used: "30173589504"
+                email: ihavcodingflowstate@gmail.com
+                executable: /workspaces/Portfolio/environments/portfolio/.venv/bin/python
+                git:
+                    commit: a677f79c979db795b4c7f345bc267e7b8a313302
+                    remote: https://github.com/iSuthar/Portfolio
+                host: codespaces-f5e668
+                memory:
+                    total: "16772870144"
+                os: Linux-6.8.0-1052-azure-x86_64-with-glibc2.39
+                program: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/NN_for_image_classification.ipynb
+                python: CPython 3.12.1
+                root: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks
+                startedAt: "2026-06-07T11:59:23.227370Z"
+                writerId: 2kml0ie3oxq8n9kl01lsmi1q3nei3h67
+        m:
+            - "1": epoch/epoch
+              "6":
+                - 3
+              "7": []
+            - "2": epoch/*
+              "5": 1
+              "6":
+                - 1
+              "7": []
+        python_version: 3.12.1
+        t:
+            "1":
+                - 2
+                - 3
+                - 5
+                - 53
+            "2":
+                - 2
+                - 3
+                - 5
+                - 53
+            "3":
+                - 2
+                - 7
+                - 14
+                - 38
+            "4": 3.12.1
+            "5": 0.27.1
+            "8":
+                - 1
+            "12": 0.27.2
+            "13": linux-x86_64
+activation:
+    value: relu
+batch_size:
+    value: 8
+epochs:
+    value: 12
+hidden_units:
+    value: 64
+img_side:
+    value: 32
+learning_rate:
+    value: 0.0005
+optimizer:
+    value: adam
+shuffle_buffer:
+    value: 2000

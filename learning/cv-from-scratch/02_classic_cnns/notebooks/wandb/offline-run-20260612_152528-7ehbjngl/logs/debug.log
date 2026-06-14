@@ -1,0 +1,5 @@
+2026-06-12 15:25:28,897 INFO    MainThread:2630 [wandb_init.py:setup_run_log_directory():723] Logging user logs to /workspaces/Portfolio/learning/cv-from-scratch/02_classic_cnns/notebooks/wandb/offline-run-20260612_152528-7ehbjngl/logs/debug.log
+2026-06-12 15:25:28,897 INFO    MainThread:2630 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to /workspaces/Portfolio/learning/cv-from-scratch/02_classic_cnns/notebooks/wandb/offline-run-20260612_152528-7ehbjngl/logs/debug-internal.log
+2026-06-12 15:25:28,897 INFO    MainThread:2630 [wandb_init.py:init():766] calling init triggers
+2026-06-12 15:25:28,897 INFO    MainThread:2630 [wandb_init.py:init():771] wandb.init called with sweep_config: {}
+config: {'epochs': 10, 'batch_size': 16, 'learning_rate': 0.001, 'architecture': 'alexnet', 'pretrained': True, 'input_size': 128, '_wandb': {}}

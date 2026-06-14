@@ -9,3 +9,8 @@
 {"time":"2026-06-06T10:55:45.020049524Z","level":"INFO","msg":"writer: started","stream_id":"mtwgr75q"}
 {"time":"2026-06-06T10:55:45.035463714Z","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
 {"time":"2026-06-06T10:55:45.035498569Z","level":"WARN","msg":"runupserter: server does not expand metric globs but the x_server_side_expand_glob_metrics setting is set; ignoring"}
+{"time":"2026-06-06T10:59:04.385111031Z","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-06-06T10:59:04.391240934Z","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-06-06T10:59:04.391268716Z","level":"INFO","msg":"handler: closed"}
+{"time":"2026-06-06T10:59:04.391841774Z","level":"INFO","msg":"sender: closed"}
+{"time":"2026-06-06T10:59:04.3918881Z","level":"INFO","msg":"stream: all finished"}

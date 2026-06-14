@@ -1,0 +1,16 @@
+{"time":"2026-06-06T11:02:08.786319991Z","level":"INFO","msg":"wandb-core"}
+{"time":"2026-06-06T11:02:08.786355468Z","level":"INFO","msg":"stream: starting","core version":"0.27.1"}
+{"time":"2026-06-06T11:02:08.891133628Z","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
+{"time":"2026-06-06T11:02:08.891177219Z","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
+{"time":"2026-06-06T11:02:08.891208788Z","level":"INFO","msg":"stream: created new stream","id":"ky0usx89"}
+{"time":"2026-06-06T11:02:08.891273155Z","level":"INFO","msg":"handler: started"}
+{"time":"2026-06-06T11:02:08.891553821Z","level":"INFO","msg":"stream: started"}
+{"time":"2026-06-06T11:02:08.891602332Z","level":"INFO","msg":"sender: started"}
+{"time":"2026-06-06T11:02:08.891585056Z","level":"INFO","msg":"writer: started","stream_id":"ky0usx89"}
+{"time":"2026-06-06T11:02:08.907019347Z","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
+{"time":"2026-06-06T11:02:08.907131987Z","level":"WARN","msg":"runupserter: server does not expand metric globs but the x_server_side_expand_glob_metrics setting is set; ignoring"}
+{"time":"2026-06-06T11:07:55.429521149Z","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-06-06T11:07:55.435099611Z","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-06-06T11:07:55.435162648Z","level":"INFO","msg":"handler: closed"}
+{"time":"2026-06-06T11:07:55.435327105Z","level":"INFO","msg":"sender: closed"}
+{"time":"2026-06-06T11:07:55.435398828Z","level":"INFO","msg":"stream: all finished"}

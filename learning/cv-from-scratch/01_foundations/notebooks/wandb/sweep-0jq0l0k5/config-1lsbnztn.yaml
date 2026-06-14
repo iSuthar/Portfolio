@@ -1,0 +1,12 @@
+wandb_version: 1
+
+batch_size:
+  value: 16
+epochs:
+  value: 10
+experiment:
+  value: transfer_learning_with_fine_tune
+img_size:
+  value: 128
+learning_rate:
+  value: 0.001

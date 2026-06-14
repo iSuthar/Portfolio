@@ -1,0 +1,70 @@
+_wandb:
+    value:
+        cli_version: 0.27.2
+        e:
+            hm4xyxf66r3reelikc9voeaffva2dler:
+                codePath: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/Transfer_learning.ipynb
+                codePathLocal: Transfer_learning.ipynb
+                cpu_count: 2
+                cpu_count_logical: 4
+                disk:
+                    /:
+                        total: "33636024320"
+                        used: "30196879360"
+                email: ihavcodingflowstate@gmail.com
+                executable: /workspaces/Portfolio/environments/portfolio/.venv/bin/python
+                git:
+                    commit: a677f79c979db795b4c7f345bc267e7b8a313302
+                    remote: https://github.com/iSuthar/Portfolio
+                host: codespaces-f5e668
+                memory:
+                    total: "16772870144"
+                os: Linux-6.8.0-1052-azure-x86_64-with-glibc2.39
+                program: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/Transfer_learning.ipynb
+                python: CPython 3.12.1
+                root: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks
+                startedAt: "2026-06-08T13:34:49.659845Z"
+                writerId: hm4xyxf66r3reelikc9voeaffva2dler
+        m:
+            - "1": batch/batch_step
+              "6":
+                - 3
+              "7": []
+            - "2": batch/*
+              "5": 1
+              "6":
+                - 1
+              "7": []
+        python_version: 3.12.1
+        t:
+            "1":
+                - 2
+                - 3
+                - 5
+                - 53
+            "2":
+                - 2
+                - 3
+                - 5
+                - 53
+            "3":
+                - 2
+                - 7
+                - 14
+                - 38
+            "4": 3.12.1
+            "5": 0.27.2
+            "8":
+                - 1
+            "12": 0.27.2
+            "13": linux-x86_64
+batch_size:
+    value: 16
+epochs:
+    value: 10
+experiment:
+    value: transfer_learning
+img_size:
+    value: 128
+learning_rate:
+    value: 0.001

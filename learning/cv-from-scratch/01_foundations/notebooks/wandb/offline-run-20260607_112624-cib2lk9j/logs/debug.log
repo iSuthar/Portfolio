@@ -1,0 +1,69 @@
+2026-06-07 11:26:24,663 INFO    Thread-15 (_run_job):15421 [wandb_setup.py:_flush():81] Current SDK version is 0.27.1
+2026-06-07 11:26:24,663 INFO    Thread-15 (_run_job):15421 [wandb_setup.py:_flush():81] Configure stats pid to 15421
+2026-06-07 11:26:24,663 INFO    Thread-15 (_run_job):15421 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-06-07 11:26:24,663 INFO    Thread-15 (_run_job):15421 [wandb_init.py:setup_run_log_directory():723] Logging user logs to /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/wandb/offline-run-20260607_112624-cib2lk9j/logs/debug.log
+2026-06-07 11:26:24,664 INFO    Thread-15 (_run_job):15421 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/wandb/offline-run-20260607_112624-cib2lk9j/logs/debug-internal.log
+2026-06-07 11:26:24,664 INFO    Thread-15 (_run_job):15421 [wandb_init.py:monkeypatch_ipython():642] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x72f5cb4cb140>
+2026-06-07 11:26:24,664 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():766] calling init triggers
+2026-06-07 11:26:24,664 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():771] wandb.init called with sweep_config: {'activation': 'relu', 'batch_size': 8, 'epochs': 12, 'hidden_units': 64, 'img_side': 228, 'learning_rate': 0.0005, 'optimizer': 'adam', 'shuffle_buffer': 2000}
+config: {'_wandb': {}}
+2026-06-07 11:26:24,664 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():814] starting backend
+2026-06-07 11:26:24,866 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():829] sending inform_init request
+2026-06-07 11:26:24,975 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():834] backend started and connected
+2026-06-07 11:26:24,976 INFO    Thread-15 (_run_job):15421 [wandb_run.py:_config_callback():1332] config_cb None None {'activation': 'relu', 'batch_size': 8, 'epochs': 12, 'hidden_units': 64, 'img_side': 228, 'learning_rate': 0.0005, 'optimizer': 'adam', 'shuffle_buffer': 2000}
+2026-06-07 11:26:24,977 INFO    Thread-15 (_run_job):15421 [wandb_run.py:_label_probe_notebook():1262] probe notebook
+2026-06-07 11:26:24,980 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():904] updated telemetry
+2026-06-07 11:26:24,988 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():927] communicating run to backend with 90.0 second timeout
+2026-06-07 11:26:24,996 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():972] starting run threads in backend
+2026-06-07 11:26:25,168 INFO    Thread-15 (_run_job):15421 [wandb_run.py:_console_start():2509] atexit reg
+2026-06-07 11:26:25,168 INFO    Thread-15 (_run_job):15421 [wandb_run.py:_redirect():2359] redirect: wrap_raw
+2026-06-07 11:26:25,168 INFO    Thread-15 (_run_job):15421 [wandb_run.py:_redirect():2428] Wrapping output streams.
+2026-06-07 11:26:25,169 INFO    Thread-15 (_run_job):15421 [wandb_run.py:_redirect():2451] Redirects installed.
+2026-06-07 11:26:25,170 INFO    Thread-15 (_run_job):15421 [wandb_init.py:init():1010] run started, returning control to user process
+2026-06-07 11:28:09,548 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:28:09,566 ERROR   wandb-AsyncioManager-main:15421 [service_client.py:_forward_responses():119] Error reading server response.
+Traceback (most recent call last):
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 115, in _forward_responses
+    while response := await self._read_server_response():
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 129, in _read_server_response
+    header = await self._reader.readexactly(_HEADER_BYTE_INT_LEN)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/streams.py", line 749, in readexactly
+    await self._wait_for_data('readexactly')
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/streams.py", line 542, in _wait_for_data
+    await self._waiter
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/selector_events.py", line 1009, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+2026-06-07 11:28:09,584 INFO    wandb-AsyncioManager-main:15421 [mailbox.py:close():154] Closing mailbox, abandoning 0 handles.
+2026-06-07 11:28:17,216 INFO    Thread-15 (_run_job):15421 [wandb_run.py:_finish():2271] finishing run isuthar-iit-roorkee/image-classification-sweep/cib2lk9j
+2026-06-07 11:28:17,223 INFO    Thread-15 (_run_job):15421 [wandb_run.py:_finish():2271] finishing run isuthar-iit-roorkee/image-classification-sweep/cib2lk9j
+2026-06-07 11:28:19,711 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:28:19,711 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:28:22,241 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:28:29,948 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:28:29,949 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:28:30,495 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:28:49,068 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:28:49,068 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:28:49,617 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:29:51,149 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:29:51,150 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:29:51,707 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:30:22,156 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:30:22,157 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:30:22,738 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:32:16,567 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:32:16,568 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:32:16,702 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:32:26,793 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:32:26,793 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:32:26,953 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:33:16,366 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:33:16,368 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:33:16,905 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend
+2026-06-07 11:33:53,599 INFO    MainThread:15421 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-06-07 11:33:53,599 INFO    MainThread:15421 [wandb_init.py:_pre_run_cell_hook():601] [no run ID] pausing backend
+2026-06-07 11:33:53,775 INFO    MainThread:15421 [wandb_init.py:_post_run_cell_hook():612] [no run ID] resuming backend

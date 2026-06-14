@@ -20,3 +20,10 @@ config: {'_wandb': {}}
 2026-06-06 10:55:45,166 INFO    Thread-12 (_run_job):66969 [wandb_run.py:_redirect():2428] Wrapping output streams.
 2026-06-06 10:55:45,166 INFO    Thread-12 (_run_job):66969 [wandb_run.py:_redirect():2451] Redirects installed.
 2026-06-06 10:55:45,167 INFO    Thread-12 (_run_job):66969 [wandb_init.py:init():1010] run started, returning control to user process
+2026-06-06 10:59:04,379 INFO    Thread-12 (_run_job):66969 [wandb_run.py:_finish():2271] finishing run isuthar-iit-roorkee/image-classification-sweep/mtwgr75q
+2026-06-06 10:59:04,380 INFO    Thread-12 (_run_job):66969 [jupyter.py:save_history():435] not saving jupyter history
+2026-06-06 10:59:04,380 INFO    Thread-12 (_run_job):66969 [jupyter.py:save_ipynb():362] not saving jupyter notebook
+2026-06-06 10:59:04,380 INFO    Thread-12 (_run_job):66969 [wandb_init.py:_jupyter_teardown():627] cleaning up jupyter logic
+2026-06-06 10:59:04,380 INFO    Thread-12 (_run_job):66969 [wandb_run.py:_atexit_cleanup():2476] got exitcode: 0
+2026-06-06 10:59:04,380 INFO    Thread-12 (_run_job):66969 [wandb_run.py:_restore():2458] restore
+2026-06-06 10:59:04,380 INFO    Thread-12 (_run_job):66969 [wandb_run.py:_restore():2464] restore done

@@ -1,0 +1,4 @@
+You must install pydot (`pip install pydot`) for `plot_model` to work.
+Epoch 1/10
+I0000 00:00:1780925501.477714   41801 tf_record_dataset_op.cc:396] The default buffer size is 262144, which is overridden by the user specified `buffer_size` of 8388608
+[1m124/184[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m6s[0m 103ms/step - accuracy: 0.5687 - loss: 1.1945

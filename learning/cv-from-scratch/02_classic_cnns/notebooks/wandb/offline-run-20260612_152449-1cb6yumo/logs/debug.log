@@ -1,0 +1,6 @@
+2026-06-12 15:24:49,748 INFO    MainThread:2630 [wandb_init.py:setup_run_log_directory():723] Logging user logs to /workspaces/Portfolio/learning/cv-from-scratch/02_classic_cnns/notebooks/wandb/offline-run-20260612_152449-1cb6yumo/logs/debug.log
+2026-06-12 15:24:49,748 INFO    MainThread:2630 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to /workspaces/Portfolio/learning/cv-from-scratch/02_classic_cnns/notebooks/wandb/offline-run-20260612_152449-1cb6yumo/logs/debug-internal.log
+2026-06-12 15:24:49,748 INFO    MainThread:2630 [wandb_init.py:monkeypatch_ipython():642] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x7a431a778080>
+2026-06-12 15:24:49,749 INFO    MainThread:2630 [wandb_init.py:init():766] calling init triggers
+2026-06-12 15:24:49,749 INFO    MainThread:2630 [wandb_init.py:init():771] wandb.init called with sweep_config: {}
+config: {'epochs': 10, 'batch_size': 16, 'learning_rate': 0.001, 'architecture': 'alexnet', 'pretrained': True, 'input_size': 128, '_wandb': {}}

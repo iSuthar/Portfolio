@@ -1,0 +1,59 @@
+_wandb:
+    value:
+        cli_version: 0.27.2
+        e:
+            bqxs7o0bo7n31nt2xo165mf1i654z70s:
+                codePath: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/Transfer_learning.ipynb
+                codePathLocal: Transfer_learning.ipynb
+                cpu_count: 2
+                cpu_count_logical: 4
+                disk:
+                    /:
+                        total: "33636024320"
+                        used: "30205149184"
+                email: ihavcodingflowstate@gmail.com
+                executable: /workspaces/Portfolio/environments/portfolio/.venv/bin/python
+                git:
+                    commit: a677f79c979db795b4c7f345bc267e7b8a313302
+                    remote: https://github.com/iSuthar/Portfolio
+                host: codespaces-f5e668
+                memory:
+                    total: "16772870144"
+                os: Linux-6.8.0-1052-azure-x86_64-with-glibc2.39
+                program: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks/Transfer_learning.ipynb
+                python: CPython 3.12.1
+                root: /workspaces/Portfolio/learning/cv-from-scratch/01_foundations/notebooks
+                startedAt: "2026-06-08T15:09:29.753948Z"
+                writerId: bqxs7o0bo7n31nt2xo165mf1i654z70s
+        m: []
+        python_version: 3.12.1
+        t:
+            "1":
+                - 2
+                - 3
+                - 5
+                - 53
+            "2":
+                - 2
+                - 3
+                - 5
+                - 53
+            "3":
+                - 2
+                - 14
+            "4": 3.12.1
+            "5": 0.27.2
+            "8":
+                - 1
+            "12": 0.27.2
+            "13": linux-x86_64
+batch_size:
+    value: 16
+epochs:
+    value: 10
+experiment:
+    value: transfer_learning_with_lr_schedule
+img_size:
+    value: 128
+learning_rate:
+    value: 0.001

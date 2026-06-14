@@ -1,0 +1,134 @@
+2026-06-12 14:46:33,569 INFO    MainThread:2630 [wandb_init.py:setup_run_log_directory():723] Logging user logs to /workspaces/Portfolio/learning/cv-from-scratch/02_classic_cnns/notebooks/wandb/offline-run-20260612_144633-2q0kts0h/logs/debug.log
+2026-06-12 14:46:33,569 INFO    MainThread:2630 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to /workspaces/Portfolio/learning/cv-from-scratch/02_classic_cnns/notebooks/wandb/offline-run-20260612_144633-2q0kts0h/logs/debug-internal.log
+2026-06-12 14:46:33,569 INFO    MainThread:2630 [wandb_init.py:init():766] calling init triggers
+2026-06-12 14:46:33,569 INFO    MainThread:2630 [wandb_init.py:init():771] wandb.init called with sweep_config: {}
+config: {'epochs': 10, 'batch_size': 16, 'learning_rate': 0.001, 'architecture': 'alexnet', 'pretrained': True, 'input_size': 128, '_wandb': {}}
+2026-06-12 14:46:36,989 INFO    MainThread:2630 [wandb_init.py:init():814] starting backend
+2026-06-12 14:46:36,989 INFO    MainThread:2630 [wandb_init.py:init():829] sending inform_init request
+2026-06-12 14:46:37,098 INFO    MainThread:2630 [wandb_init.py:init():834] backend started and connected
+2026-06-12 14:46:37,101 INFO    MainThread:2630 [wandb_run.py:_label_probe_notebook():1276] probe notebook
+2026-06-12 14:46:37,104 INFO    MainThread:2630 [wandb_init.py:init():904] updated telemetry
+2026-06-12 14:46:37,110 INFO    MainThread:2630 [wandb_init.py:init():927] communicating run to backend with 90.0 second timeout
+2026-06-12 14:46:37,117 INFO    MainThread:2630 [wandb_init.py:init():972] starting run threads in backend
+2026-06-12 14:46:37,590 INFO    MainThread:2630 [wandb_run.py:_console_start():2523] atexit reg
+2026-06-12 14:46:37,590 INFO    MainThread:2630 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-06-12 14:46:37,591 INFO    MainThread:2630 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-06-12 14:46:37,591 INFO    MainThread:2630 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-06-12 14:46:37,592 INFO    MainThread:2630 [wandb_init.py:init():1010] run started, returning control to user process
+2026-06-12 14:46:44,246 INFO    MainThread:2630 [wandb_watch.py:_watch():69] Watching
+2026-06-12 15:20:28,465 INFO    wandb-AsyncioManager-main:2630 [service_client.py:_forward_responses():122] [no run ID] Reached EOF.
+2026-06-12 15:20:28,465 INFO    wandb-AsyncioManager-main:2630 [mailbox.py:close():154] [no run ID] Closing mailbox, abandoning 2 handles.
+2026-06-12 15:24:49,751 INFO    MainThread:2630 [wandb_run.py:_finish():2285] finishing run alexnet-flowers-v2/2q0kts0h
+2026-06-12 15:24:49,752 ERROR   MainThread:2630 [wandb_init.py:init():1526] [no run ID] error in wandb.init()
+Traceback (most recent call last):
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_init.py", line 1511, in init
+    run = wi.init(run_settings, run_config, run_printer)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_init.py", line 787, in init
+    self._wl.finish_all_active_runs()
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_setup.py", line 167, in finish_all_active_runs
+    run.finish()
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 329, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 374, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 2267, in finish
+    self._finish(exit_code)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 329, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 2286, in _finish
+    with telemetry.context(run=self) as tel:
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/telemetry.py", line 45, in __exit__
+    self._run._telemetry_callback(self._obj)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 687, in _telemetry_callback
+    self._telemetry_flush()
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 700, in _telemetry_flush
+    self._interface._publish_telemetry(self._telemetry_obj)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/interface/interface_shared.py", line 122, in _publish_telemetry
+    self._publish(rec)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/asyncio_manager.py", line 137, in run
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/asyncio_manager.py", line 223, in _wrap
+    return await fn()
+           ^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 42, in publish
+    await self._send_server_request(request)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 75, in _send_server_request
+    raise self._broken_exc.with_traceback(self._broken_tb)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 84, in _send_server_request
+    await self._drain_writer()
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 92, in _drain_writer
+    await self._writer.drain()
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/streams.py", line 389, in drain
+    await self._protocol._drain_helper()
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/streams.py", line 166, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-06-12 15:25:28,899 INFO    MainThread:2630 [wandb_run.py:_finish():2285] finishing run alexnet-flowers-v2/2q0kts0h
+2026-06-12 15:25:28,899 ERROR   MainThread:2630 [wandb_init.py:init():1526] [no run ID] error in wandb.init()
+Traceback (most recent call last):
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_init.py", line 1511, in init
+    run = wi.init(run_settings, run_config, run_printer)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_init.py", line 787, in init
+    self._wl.finish_all_active_runs()
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_setup.py", line 167, in finish_all_active_runs
+    run.finish()
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 329, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 374, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 2267, in finish
+    self._finish(exit_code)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 329, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 2286, in _finish
+    with telemetry.context(run=self) as tel:
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/telemetry.py", line 45, in __exit__
+    self._run._telemetry_callback(self._obj)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 687, in _telemetry_callback
+    self._telemetry_flush()
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 700, in _telemetry_flush
+    self._interface._publish_telemetry(self._telemetry_obj)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/interface/interface_shared.py", line 122, in _publish_telemetry
+    self._publish(rec)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/asyncio_manager.py", line 137, in run
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/asyncio_manager.py", line 223, in _wrap
+    return await fn()
+           ^^^^^^^^^^
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 42, in publish
+    await self._send_server_request(request)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 75, in _send_server_request
+    raise self._broken_exc.with_traceback(self._broken_tb)
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 84, in _send_server_request
+    await self._drain_writer()
+  File "/workspaces/Portfolio/environments/portfolio/.venv/lib/python3.12/site-packages/wandb/sdk/lib/service/service_client.py", line 92, in _drain_writer
+    await self._writer.drain()
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/streams.py", line 389, in drain
+    await self._protocol._drain_helper()
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/streams.py", line 166, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
